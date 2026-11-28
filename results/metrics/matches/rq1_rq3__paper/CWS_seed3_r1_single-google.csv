@@ -1,0 +1,3 @@
+gt,req,sim_avg,sim_bert,sim_roberta,sim_openai
+the system should maintain a grade history.,"shall the system maintain a record of all course content and assignments, ensuring data integrity and auditability.",0.8093484782216605,0.872934852657443,0.976573337687747,0.5785372443197913
+the system must provide a wiki where actors can collaboratively create networks of documents.,"shall the system support collaborative tools, such as wikis and blogs, to enable student interaction and knowledge sharing.",0.8080641881030054,0.8431570706433335,0.9700553601786981,0.6109801334869845

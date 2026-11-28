@@ -1,0 +1,2 @@
+gt,req,sim_avg,sim_bert,sim_roberta,sim_openai
+the system shall retain existing hipaa compliance capabilities.,shall maintain regulatory compliance with hipaa and fda standards.,0.8060863059610002,0.8164334373845042,0.922126630226111,0.6796988502723855

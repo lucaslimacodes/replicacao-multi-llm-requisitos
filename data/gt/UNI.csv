@@ -1,0 +1,33 @@
+The system shall not allow stays longer than 7 nights.
+Students shall provide their institutional email address during registration.
+The system shall verify the provided email via the corresponding university.
+The system shall manage the use of points.
+The system shall grant students a certain number of points upon registration.
+Students shall be able to view their own balance.
+Students shall be able to view bookings related to their own room.
+Students shall be able to make a room available.
+"To publish a room, the system shall require photos, availability period, address, and cost in points per night."
+Students shall be able to view their own room (if saved).
+Students shall be able to edit their room information.
+"Students shall be able to unpublish their room (saved, not public)."
+Students shall be able to remove their room (if saved).
+Students shall be able to view reviews related to their room.
+Students shall receive the corresponding points when their room is used.
+Students shall be able to search for rooms.
+Students shall be able to filter the search by city and lodging period.
+Students shall be able to view a room.
+Students shall be able to view a room?s reviews.
+Students shall be able to book a room.
+Students shall be able to cancel a booking.
+Students shall be able to reject a booking for their own room.
+Students shall be able to see reviews related to the person booking the room.
+The system shall ensure students have enough points to book the room.
+"The system shall allow adding ?bonuses,? such as towels and similar, with an appropriate additional points-per-night cost."
+The system shall retain 10% of the points paid by students.
+Students may purchase points from UniRoomShare.
+Points may be used only for room bookings.
+Students shall be able to leave reviews of rooms.
+Students shall be able to leave reviews of other students.
+Students shall be able to see the reviews they have written.
+Students shall be able to edit the reviews they have written.
+Students shall be able to delete the reviews they have written.

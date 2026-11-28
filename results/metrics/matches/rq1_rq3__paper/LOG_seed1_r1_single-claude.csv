@@ -1,0 +1,2 @@
+gt,req,sim_avg,sim_bert,sim_roberta,sim_openai
+the system shall compute and suggest routes that reduce transport time for priority orders.,shall optimize delivery routes for reduced delays and costs.,0.8296348800112043,0.8665788020140037,0.9374623323135194,0.6848635057060898

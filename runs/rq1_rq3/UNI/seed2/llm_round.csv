@@ -1,0 +1,131 @@
+text,llm,round
+SHALL ENABLE university students to register and manage their profiles using their university email addresses.,claude,1
+SHALL ALLOW university students to list available accommodations with details and availability.,claude,1
+SHALL ENABLE university students to search and book accommodations using a points-based system.,claude,1
+SHALL ALLOW university students to manage bookings and reviews for both hosts and guests.,claude,1
+SHALL VERIFY student status through integration with university email systems.,claude,1
+SHALL ENFORCE a maximum stay duration of seven nights per booking.,claude,1
+SHALL ALLOW points to be used exclusively for accommodation purposes and not for currency conversion.,claude,1
+SHALL REQUIRE all users to be verified university students with valid institutional email addresses.,claude,1
+SHALL NOT ALLOW monetary transactions between users.,claude,1
+SHALL NOT ALLOW long-term rental services.,claude,1
+SHALL NOT ALLOW accommodation for non-students.,claude,1
+SHALL TRACK the number of successful accommodations exchanged.,claude,1
+SHALL MONITOR user registration and activity rates.,claude,1
+SHALL PROCESS points transactions without issues.,claude,1
+SHALL NOT handle disputes between users directly.,claude,1
+SHALL NOT have backup verification methods if email verification fails.,claude,1
+SHALL NOT scale the points economy without additional mechanisms.,claude,1
+SHALL the system enable university students to register and manage their profiles using their verified university email addresses.,google,1
+"SHALL the system facilitate temporary stays in university cities through a points-based, non-monetary accommodation exchange.",google,1
+SHALL the system deduct a percentage of points from each transaction as a service fee.,google,1
+SHALL the system integrate with university email systems for user registration and verification.,google,1
+SHALL the system allow students to list available accommodations with details and availability.,google,1
+SHALL the system enable students to search and book accommodations in other university cities using the points system.,google,1
+SHALL the system manage bookings and reviews for both hosts and guests.,google,1
+"SHALL the system handle the allocation, spending, earning, and purchasing of points strictly for accommodation purposes.",google,1
+SHALL the system enforce a maximum stay duration of seven nights per booking.,google,1
+SHALL the system require all users to be verified university students.,google,1
+SHALL the system utilize a proprietary points-based economy exclusively for accommodation transactions.,google,1
+SHALL the system ensure points cannot be converted to currency.,google,1
+SHALL the system provide a mechanism for students to provide reviews and ratings for stays and users.,google,1
+"SHALL the system manage user profiles, including accommodation details and points balances.",google,1
+SHALL the system support peer-to-peer accommodation exchange activities.,google,1
+SHALL the system operate on common mobile and web platforms accessible over standard internet networks.,google,1
+"SHALL the system rely on backend services for user authentication, data storage, and transaction processing.",google,1
+SHALL the system ensure compatibility with mainstream operating systems and browsers.,google,1
+SHALL the system handle data securely for user information and transactions.,google,1
+SHALL the system account for continuous internet connectivity for all operations.,google,1
+SHALL the system account for users providing accurate accommodation details.,google,1
+SHALL the system account for users adhering to the points system rules.,google,1
+SHALL the system not support monetary transactions between users.,google,1
+SHALL the system not support long-term rental services.,google,1
+SHALL the system not support accommodation for non-students.,google,1
+The system SHALL enable university students to register and manage their profiles using their university email addresses.,llama,1
+The system SHALL allow students to list available accommodations by providing details and availability.,llama,1
+The system SHALL enable students to search and book accommodations in other university cities using a points system.,llama,1
+The system SHALL manage bookings and reviews for both hosts and guests.,llama,1
+"The system SHALL handle the allocation, spending, earning, and purchasing of points strictly for accommodation purposes.",llama,1
+The system SHALL deduct a percentage of points from each transaction as a service fee.,llama,1
+The system SHALL enforce a maximum stay duration of seven nights per booking.,llama,1
+The system SHALL integrate with university email systems for user registration and verification.,llama,1
+The system SHALL verify student status through university email integration.,llama,1
+The system SHALL support peer reviews and ratings for trust and safety.,llama,1
+The system SHALL ensure secure data handling for user information and transactions.,llama,1
+The system SHALL assume that all users are legitimate university students with valid institutional email addresses.,llama,1
+The system SHALL assume that universities will cooperate in email verification processes.,llama,1
+The system SHALL depend on the continuous availability of internet connectivity for all operations.,llama,1
+The system SHALL require users to provide accurate accommodation details and adhere to the points system rules without external financial incentives.,llama,1
+The system SHALL enable users to earn points for hosting accommodations.,llama,1
+The system SHALL enable users to spend points for booking accommodations.,llama,1
+The system SHALL enable users to receive points for staying in accommodations.,llama,1
+The system SHALL deduct points from users for booking accommodations.,llama,1
+The system SHALL deduct points from users for staying in accommodations.,llama,1
+The system SHALL allow users to view their points balance.,llama,1
+The system SHALL allow users to view their transaction history.,llama,1
+The system SHALL allow users to view reviews and ratings from other users.,llama,1
+The system SHALL allow users to leave reviews and ratings for other users.,llama,1
+"The system SHALL ensure that points can only be used for accommodations, not sold.",llama,1
+The system SHALL ensure that all users must be verified university students.,llama,1
+The system SHALL ensure that the maximum stay duration of seven nights per booking is enforced.,llama,1
+The system SHALL ensure that the points system is used for accommodation purposes only.,llama,1
+The system SHALL ensure that user information and transactions are handled securely.,llama,1
+The system SHALL ensure that internet connectivity is available for all operations.,llama,1
+The system SHALL ensure that users provide accurate accommodation details and adhere to the points system rules.,llama,1
+The system SHALL ensure that universities cooperate in email verification processes.,llama,1
+SHALL enable university students to register and manage their profiles using their institutional email addresses.,mistral,1
+"SHALL provide a mechanism for listing available accommodations by detailing location, availability, and other relevant information.",mistral,1
+"SHALL implement a points-based booking system for temporary stays, deducting a service fee from each transaction.",mistral,1
+SHALL facilitate search functionality for accommodations in other university cities using the points system.,mistral,1
+SHALL manage bookings and reviews for both hosts and guests.,mistral,1
+"SHALL handle the allocation, spending, earning, and purchasing of points strictly for accommodation purposes.",mistral,1
+SHALL enforce a maximum stay duration of seven nights per booking.,mistral,1
+SHALL integrate with university email systems for user registration and verification.,mistral,1
+SHALL ensure that points can only be used for accommodations and not converted to currency.,mistral,1
+SHALL implement secure data handling for user information and transactions.,mistral,1
+SHALL require users to be legitimate university students with valid institutional email addresses.,mistral,1
+SHALL assume that universities will cooperate in email verification processes.,mistral,1
+SHALL depend on the continuous availability of internet connectivity for all operations.,mistral,1
+SHALL expect users to provide accurate accommodation details and adhere to the points system rules without external financial incentives.,mistral,1
+SHALL not facilitate monetary transactions between users.,mistral,1
+SHALL not offer long-term rental services.,mistral,1
+SHALL not provide accommodations for non-students.,mistral,1
+SHALL provide a mechanism for handling disputes between users (if necessary).,mistral,1
+SHALL have backup verification methods in case email verification fails (if necessary).,mistral,1
+SHALL design strategies to prevent points economy inflation (if necessary).,mistral,1
+SHALL monitor user activity and registration rates as success metrics.,mistral,1
+SHALL track points transactions processed without issues as success metrics.,mistral,1
+"SHALL address open questions related to dispute handling, backup verification methods, and points economy scaling (if necessary).",mistral,1
+The system SHALL enable temporary student accommodation exchange in different university cities.,openai,1
+"The system SHALL facilitate a points-based, non-monetary lodging system.",openai,1
+The system SHALL verify student status through integration with university email systems.,openai,1
+The system SHALL support peer reviews and ratings for trust and safety.,openai,1
+The system SHALL allow university students to register and manage their profiles using university email.,openai,1
+The system SHALL enable accommodation listing and search functionality.,openai,1
+The system SHALL process points-based bookings and transactions.,openai,1
+The system SHALL manage review and feedback for stays and users.,openai,1
+"The system SHALL allocate, spend, earn, and purchase points strictly for accommodation purposes.",openai,1
+The system SHALL enforce a maximum stay duration of seven nights per booking.,openai,1
+The system SHALL ensure points can only be used for accommodations and SHALL NOT allow conversion to currency.,openai,1
+The system SHALL require all users to be verified university students.,openai,1
+The system SHALL assume all users are legitimate university students with valid institutional email addresses.,openai,1
+The system SHALL depend on the continuous availability of internet connectivity for all operations.,openai,1
+The system SHALL require users to provide accurate accommodation details.,openai,1
+The system SHALL enforce adherence to the points system rules without external financial incentives.,openai,1
+"The, system SHALL interface with university email systems for user registration and verification.",openai,1
+The system SHALL ensure secure data handling for user information and transactions.,openai,1
+The system SHALL allow users to search and book accommodations in other university cities using a points system.,openai,1
+The system SHALL manage bookings and reviews for both hosts and guests.,openai,1
+The system SHALL handle the deduction of a percentage of points from each transaction as a service fee.,openai,1
+The system SHALL enable users to list available accommodations by providing details and availability.,openai,1
+The system SHALL ensure users are exclusively university students with valid institutional email addresses.,openai,1
+The system SHALL require registration as a member to participate in any accommodation exchange activities.,openai,1
+The system SHALL support user interaction through common mobile and web platforms.,openai,1
+The system SHALL operate on standard internet networks without specific hardware dependencies.,openai,1
+The system SHALL ensure compatibility with mainstream operating systems and browsers.,openai,1
+"The system SHALL provide users with the capability to manage their accommodations, points, and interactions with other students.",openai,1
+The system SHALL ensure that universities cooperate in email verification processes.,openai,1
+The system SHALL assume that users are familiar with basic mobile or web application usage.,openai,1
+The system SHALL ensure that all users are verified university students.,openai,1
+The system SHALL ensure that points can only be used for accommodations and SHALL NOT be convertible to currency.,openai,1
+The system SHALL ensure that the points economy is scalable without inflation.,openai,1

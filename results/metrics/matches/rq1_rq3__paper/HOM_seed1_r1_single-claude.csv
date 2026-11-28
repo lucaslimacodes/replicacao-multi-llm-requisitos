@@ -1,0 +1,3 @@
+gt,req,sim_avg,sim_bert,sim_roberta,sim_openai
+"the system shall be compatible with a centralized hvac (heating, ventilation and air conditioning) systems: gas, oil, electricity, solar, or a combination of two or more.",shall require compatible hvac systems and standard residential electrical systems.,0.8254976146008017,0.844116799824854,0.9150522382259667,0.7173238057515843
+"digitalhome planner shall provide a user with the capability to direct the system to set various preset home parameters (temperature, humidity, security contacts, and on/off appliance/light status) for certain time periods.",shall allow planning and scheduling of home parameters by users.,0.8257186964084241,0.8064370703979272,0.9512641159237136,0.7194549029036315

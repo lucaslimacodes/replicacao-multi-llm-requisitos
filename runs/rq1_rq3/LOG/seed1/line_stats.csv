@@ -1,0 +1,8 @@
+round,step,slot,kept,dropped,duplicates
+1,generate,claude,19,0,0
+1,generate,google,67,0,2
+1,generate,llama,45,1,209
+1,generate,mistral,61,0,13
+1,generate,openai,64,0,326
+1,unify,openai,249,0,6
+1,improve,openai,245,0,371

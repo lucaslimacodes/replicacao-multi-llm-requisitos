@@ -1,0 +1,26 @@
+# RQ1 + RQ3 numa única execução de 1 rodada.
+rq1_rq3:
+  datasets: [CWS, UNI, LIS, HOM, LOG]   # do menor para o maior
+  nrounds: 1
+  improve: true
+  slots: [claude, google, llama, mistral, openai]
+  unify_slot: openai
+  improve_slot: openai
+  seeds: [1, 2, 3]
+
+# Teste rápido de fumaça (Fase 3).
+smoke:
+  datasets: [CWS]
+  nrounds: 1
+  improve: true
+  slots: [claude, google, llama, mistral, openai]
+  unify_slot: openai
+  improve_slot: openai
+  seeds: [1]
+
+# Avaliação: componentes de Sim_avg e limiar.
+evaluation:
+  encoders: [bert, roberta, openai]          # configuração do artigo
+  # encoders: [bert, roberta, "ollama:bge-m3"]  # alternativa 100% local (sensibilidade)
+  tau: 0.80
+  tau_sweep: [0.70, 0.75, 0.80, 0.85]

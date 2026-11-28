@@ -1,0 +1,5 @@
+gt,req,sim_avg,sim_bert,sim_roberta,sim_openai
+the system must allow actors to organize their voice clips into a portfolio.,the system shall enable audio recording and portfolio management for students to showcase their work and learning progress.,0.82964441662418,0.8416708173630443,0.9828771242241084,0.6643853082853874
+the system must provide a wiki where actors can collaboratively create networks of documents.,the system shall support collaborative tools such as wikis and blogs for students and professors to collaborate on course materials.,0.8211213441215621,0.8861833819333125,0.935930757919244,0.64124989251213
+the system must provide a blog engine.,the system shall depend on third-party components for features such as web feeds and social tools.,0.811549113506696,0.9464875282871138,0.9462993037739481,0.5418605084590261
+the system must provide both e-mail and sms notifications for pages.,the system shall integrate with external notification systems for delivering timely notifications to users.,0.809716465947781,0.930086799325892,0.8711723044576696,0.6278902940597811

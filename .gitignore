@@ -1,0 +1,22 @@
+# Ambiente e segredos
+.venv/
+.env
+__pycache__/
+cache/
+
+# Material local que não faz parte do repositório
+PLANO.md
+paper/
+original/
+IEEE_Conference_Template/
+IEEE_Conference_Template.zip
+scripts/04_paper_figures.py
+scripts/90_bench_unifier.py
+
+# Execuções: só a execução principal é versionada
+runs/*
+!runs/rq1_rq3/
+results/metrics/bench_unifier.csv
+results/metrics/smoke__paper.csv
+results/metrics/matches/smoke__paper/
+results/figures/

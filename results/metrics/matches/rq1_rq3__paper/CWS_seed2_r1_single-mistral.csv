@@ -1,0 +1,7 @@
+gt,req,sim_avg,sim_bert,sim_roberta,sim_openai
+the system must allow actors to organize their voice clips into a portfolio.,"the system shall support audio-based learning activities, including recording and portfolio management.",0.8031267100717482,0.8839821548559419,0.9093241041411302,0.6160738712181726
+the system must allow web feeds to be turned on or off on a per-page basis.,the system shall depend on third-party components for features such as web feeds.,0.8102645554169654,0.9616455092479645,0.914438222362911,0.5547099346400209
+the system must provide a wiki where actors can collaboratively create networks of documents.,the system shall utilize third-party collaborative tools for enhanced functionality.,0.805984755698629,0.9157586652056098,0.9739817050389163,0.5282138968513609
+"the system should be available 24 hours a day, 7 days a week.",the system shall strive for system availability during peak usage.,0.8601506446694396,0.9334221367583357,0.9858598767234804,0.6611699205265028
+the system should support at least 1000 concurrent users.,the system shall aim for high user satisfaction with the enhanced features.,0.8066512057043593,0.9420157812649956,0.9911979348565308,0.4867399009915516
+the system must be maintainable without substantial modification.,the system shall prioritize long-term maintainability of integrated components for continued success.,0.8671712015666534,0.932357359579614,0.9596954805642421,0.7094607645561037

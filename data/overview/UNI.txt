@@ -1,0 +1,25 @@
+The system operates as an independent peer-to-peer accommodation exchange platform for university students, facilitating temporary stays in cities different from their study location without monetary transactions. It interfaces with university email systems for identity verification and manages a proprietary points-based economy where students earn, spend, and receive points for hosting or staying, with the system itself deducting a percentage of points from each transaction as a service fee.
+
+The software enables students to register and manage their profiles using university email, list available accommodations by providing details and availability, search and book accommodations in other university cities using a points system, and manage bookings and reviews for both hosts and guests. It also handles the allocation, spending, earning, and purchasing of points strictly for accommodation purposes.
+
+Users are exclusively university students who possess valid institutional email addresses, requiring them to be registered members to participate in any accommodation exchange activities. They are expected to be familiar with basic mobile or web application usage for managing their accommodations, points, and interactions with other students.
+
+The application is designed to operate on common mobile and web platforms, accessible over standard internet networks. It relies on backend services for user authentication, data storage, and transaction processing, ensuring compatibility with mainstream operating systems and browsers without specific hardware dependencies.
+
+The system must enforce a maximum stay duration of seven nights per booking and integrate with university email systems for user registration and verification. It adheres to a non-monetary, points-based economy where points can only be used for stays and not converted to currency, and it must implement secure data handling for user information and transactions.
+
+The system assumes that all users are legitimate university students with valid institutional email addresses and that universities will cooperate in email verification processes. It depends on the continuous availability of internet connectivity for all operations and on users providing accurate accommodation details and adhering to the points system rules without external financial incentives.
+
+```json
+{
+  "Goals": ["Enable temporary student accommodation exchange in different university cities", "Facilitate a points-based, non-monetary lodging system", "Verify student status through university email integration", "Support peer reviews and ratings for trust and safety"],
+  "Actors": ["University Student"],
+  "Capabilities": ["User registration and profile management via university email", "Accommodation listing and search functionality", "Points-based booking and transaction processing", "Review and feedback management for stays and users"],
+  "KeyIntegrations": ["University email systems for verification"],
+  "Constraints": ["Maximum stay duration of 7 nights per booking", "Points can only be used for accommodations, not sold", "All users must be verified university students"],
+  "Assumptions": ["Users have valid university email addresses", "Universities support email verification processes", "Users provide accurate accommodation information"],
+  "NonGoals": ["Monetary transactions between users", "Long-term rental services", "Accommodation for non-students"],
+  "SuccessMetrics": ["Number of successful accommodations exchanged", "User registration and activity rates", "Points transactions processed without issues"],
+  "OpenQuestions": ["How to handle disputes between users?", "What backup verification methods exist if email verification fails?", "How to scale points economy without inflation?"]
+}
+```

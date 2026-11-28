@@ -1,0 +1,101 @@
+text,llm,round
+Manage course content and assignments for students and professors.,claude,1
+Facilitate file uploads and submissions for assignments by students.,claude,1
+Support collaborative tools such as wikis and blogs for students and professors.,claude,1
+Enable audio recording and portfolio management for students.,claude,1
+Provide notifications and web feeds to users.,claude,1
+Integrate with authentication services for user management.,claude,1
+Integrate with external notification systems for timely updates.,claude,1
+Integrate with third-party collaborative tools for enhanced functionality.,claude,1
+Adhere to educational technology standards for courseware development.,claude,1
+Comply with accessibility policies to ensure inclusivity.,claude,1
+Integrate with existing institutional systems for seamless operation.,claude,1
+Ensure stable network connectivity for uninterrupted access.,claude,1
+Rely on external authentication services for reliable user management.,claude,1
+Support third-party components for features such as web feeds and social tools.,claude,1
+Avoid replacing all existing courseware features with new enhancements.,claude,1
+Do not serve as a standalone social platform.,claude,1
+Do not provide real-time communication tools as a primary function.,claude,1
+Measure user satisfaction with enhanced features as a success metric.,claude,1
+Ensure system availability during peak usage times.,claude,1
+Aim to reduce administrative overhead through improved management capabilities.,claude,1
+"SHALL the system manage course content, including text, audio, and video files, for use by students and professors.",google,1
+"SHALL the system facilitate assignment submissions, supporting various file formats and submission types.",google,1
+"SHALL the system support collaborative tools, such as wikis and blogs, to enable student interaction and knowledge sharing.",google,1
+SHALL the system provide audio recording capabilities for students to create and manage audio portfolios.,google,1
+"SHALL the system deliver notifications and web feeds to users, providing updates on course activities and relevant information.",google,1
+SHALL the system integrate with existing institutional authentication services for user management and access control.,google,1
+SHALL the system integrate with external notification systems to send announcements and reminders to users.,google,1
+SHALL the system support file uploads and downloads for assignments and course materials.,google,1
+SHALL the system provide a web-based interface accessible through standard browsers.,google,1
+SHALL the system adhere to established educational technology standards and accessibility guidelines.,google,1
+SHALL the system comply with relevant data protection policies and regulations.,google,1
+"SHALL the system support role-based access control for students, professors, and system administrators.",google,1
+SHALL the system monitor system performance and availability to ensure a stable learning environment.,google,1
+SHALL the system provide administrators with tools for managing course configurations and user accounts.,google,1
+"SHALL the system integrate with third-party collaborative tools, as configured by system administrators.",google,1
+"SHALL the system handle network connectivity issues gracefully, providing informative error messages to users.",google,1
+SHALL the system maintain a record of all user activity and system events for auditing and reporting purposes.,google,1
+SHALL the system support the storage and retrieval of audio files for student portfolios.,google,1
+SHALL the system provide a mechanism for system administrators to update and maintain the system’s configuration.,google,1
+SHALL the system log all critical events and errors for troubleshooting and recovery.,google,1
+"The system SHALL enable professors to manage course content, including creation, editing, and deletion of assignments and materials.",llama,1
+"The system SHALL facilitate file uploads and submissions for students, with support for various file formats and submission deadlines.",llama,1
+"The system SHALL provide collaborative tools, such as wikis and blogs, for students to work together on assignments and projects.",llama,1
+"The system SHALL enable audio recording and portfolio management for students, allowing them to record and upload audio files and track their progress.",llama,1
+"The system SHALL provide notifications and web feeds to users, keeping them informed about upcoming events, deadlines, and new content.",llama,1
+"The system SHALL integrate with external authentication services, allowing users to log in securely and access the system.",llama,1
+"The system SHALL comply with established educational technology standards, ensuring compatibility with existing institutional systems.",llama,1
+"The system SHALL adhere to accessibility policies, providing equal access to users with disabilities.",llama,1
+"The system SHALL enable professors to assess student assignments and provide feedback, with support for grading and rubrics.",llama,1
+"The system SHALL provide analytics and reporting tools for professors and administrators, helping them track student progress and system usage.",llama,1
+"The system SHALL support diverse teaching methods and tools, including audio-based learning activities and multimedia content.",llama,1
+"The system SHALL enable system administrators to configure and maintain the system, including user management and system settings.",llama,1
+"The system SHALL provide a web-based interface, accessible through standard browsers and typical campus or internet networks.",llama,1
+"The system SHALL operate on common server platforms, ensuring compatibility with existing infrastructure.",llama,1
+"The system SHALL assume stable network connectivity, relying on external authentication services for user management.",llama,1
+"The system SHALL integrate with existing institutional data systems, providing a seamless user experience.",llama,1
+"The system SHALL comply with relevant data protection policies, ensuring the security and confidentiality of user data.",llama,1
+"The system SHALL provide a scalable architecture, supporting growth and increasing demand.",llama,1
+"The system SHALL enable professors to create and manage audio-based learning activities, including recording and playback.",llama,1
+"The system SHALL provide a user-friendly interface, with clear navigation and minimal cognitive load.",llama,1
+"Students SHALL be able to access course content, submit assignments, and participate in collaborative tools such as wikis and blogs through a web-based interface.",mistral,1
+"Professors SHALL manage course content, assess assignments, and receive notifications about student submissions and system events.",mistral,1
+"System Administrators SHALL maintain the system, configure its settings, and ensure compliance with accessibility and data protection policies.",mistral,1
+The system SHALL integrate with existing institutional authentication services for user management.,mistral,1
+The system SHALL comply with established educational technology standards.,mistral,1
+The system SHALL provide notifications to users via email or other designated channels.,mistral,1
+"The system SHALL support audio-based learning activities, including recording and portfolio management.",mistral,1
+The system SHALL enable file uploads and submissions for assignments and collaborative content.,mistral,1
+The system SHALL integrate with external notification systems for enhanced communication capabilities.,mistral,1
+The system SHALL utilize third-party collaborative tools for enhanced functionality.,mistral,1
+The system SHALL ensure stable network connectivity for optimal performance.,mistral,1
+The system SHALL rely on external authentication services for user management and security.,mistral,1
+The system SHALL depend on third-party components for features such as web feeds.,mistral,1
+"The system SHALL not replace all existing courseware features, but rather augment and refine them.",mistral,1
+"The system SHALL not serve as a standalone social platform, but rather focus on educational management and learning experiences.",mistral,1
+"The system SHALL not provide real-time communication tools, but rather facilitate notifications and asynchronous communication.",mistral,1
+The system SHALL aim for high user satisfaction with the enhanced features.,mistral,1
+The system SHALL strive for system availability during peak usage.,mistral,1
+The system SHALL aim to reduce administrative overhead through automation and streamlined workflows.,mistral,1
+The system SHALL prioritize long-term maintainability of integrated components for continued success.,mistral,1
+"The system SHALL support the management of course content and assignments by enabling the creation, modification, and deletion of course materials and tasks.",openai,1
+The system SHALL facilitate file uploads and submissions by allowing students to submit assignments in various formats and professors to review and grade them.,openai,1
+The system SHALL support collaborative tools such as wikis and blogs to enable students and professors to engage in shared content creation and discussion.,openai,1
+The system SHALL enable audio recording and portfolio management to allow students to create and store audio-based learning materials and assessments.,openai,1
+"The system SHALL provide notifications and web feeds to inform users of updates, submissions, and system events through integrated external notification systems.",openai,1
+The system SHALL integrate with existing institutional authentication services to ensure secure and seamless user access for all actors.,openai,1
+The system SHALL comply with established educational technology standards to ensure interoperability and compatibility with institutional systems.,openai,1
+"The system SHALL adhere to accessibility policies to ensure all users, including those with disabilities, can access and use the system effectively.",openai,1
+The system SHALL integrate with third-party collaborative tools to enhance functionality and support diverse teaching methods.,openai,1
+The system SHALL maintain user data and configurations in accordance with data protection policies and institutional compliance requirements.,openai,1
+"The system SHALL allow system administrators to configure and manage system settings, user roles, and access controls.",openai,1
+"The system SHALL ensure stable network connectivity for all users, relying on institutional infrastructure for reliable access.",openai,1
+"The system SHALL provide reporting and analytics capabilities to monitor user activity, system performance, and content engagement.",openai,1
+"The system SHALL support the administration of courses by enabling professors to create, organize, and manage course structures and schedules.",openai,1
+"The system SHALL enable the assessment of assignments by allowing professors to provide feedback, assign grades, and track student progress.",openai,1
+The system SHALL support the storage and retrieval of audio content to ensure efficient management of audio-based learning materials.,openai,1
+The system SHALL ensure the security and privacy of user data by implementing appropriate access controls and encryption mechanisms.,openai,1
+The system SHALL provide system monitoring and recovery capabilities to detect and resolve operational issues and ensure system availability.,openai,1
+The system SHALL allow for the customization of user interfaces and workflows to meet the specific needs of different user roles and institutional requirements.,openai,1
+"The system SHALL support the integration of external data systems to synchronize user information, course data, and academic records across institutional platforms.",openai,1

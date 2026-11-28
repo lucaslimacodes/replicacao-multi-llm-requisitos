@@ -1,0 +1,9 @@
+gt,req,sim_avg,sim_bert,sim_roberta,sim_openai
+the system shall compute and suggest routes that reduce transport time for priority orders.,shall the system optimize delivery routes to minimize delays and vehicle wear.,0.8530214329934319,0.8706767803967687,0.9452031664245565,0.7431843521589706
+the system shall provide the shipment’s real-time location to the customer.,shall the system enable users to track shipments from origin to destination.,0.842594535282243,0.8547240627845777,0.9306076641038998,0.7424518789582514
+the system shall generate reports that rank drivers by efficiency.,shall the system generate reports on transportation performance and key metrics.,0.8507495688519011,0.8643288876994568,0.9912419906745407,0.696677828181706
+the system shall send automatic alerts to the manager and driver when a service is approaching.,shall the system provide alerts for deviations from planned routes or schedules.,0.8436643874001644,0.8625235894045135,0.9838986534771688,0.6845709193188109
+"the system shall integrate with corporate fuel cards, importing data automatically.",shall the system integrate with external inventory management systems for accurate stock tracking.,0.8030764396451825,0.9051473019670142,0.9874550234887876,0.5166269934797457
+the system shall generate reports on average warehouse waiting time.,shall the system support warehouse staff in managing inventory and logistics workflows.,0.81608095324484,0.8903742557301693,0.9896456169033016,0.5682229871010495
+the system shall update data via the trucks’ gps.,shall the system support truck drivers in tracking deliveries and managing routes.,0.8418299077324432,0.9048730036397314,0.9763013884330015,0.6443153311245963
+the system shall keep a history of electronic invoices linked to each delivery.,shall the system maintain a record of all shipments and related documentation.,0.8356134062073255,0.8647901068722597,0.9922426050633291,0.6498075066863878

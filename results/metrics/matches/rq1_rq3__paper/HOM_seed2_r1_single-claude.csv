@@ -1,0 +1,2 @@
+gt,req,sim_avg,sim_bert,sim_roberta,sim_openai
+"the system shall be compatible with a centralized hvac (heating, ventilation and air conditioning) systems: gas, oil, electricity, solar, or a combination of two or more.",shall support multiple hvac energy sources.,0.8231970677705768,0.856768258924661,0.8990219605314972,0.7138009838555719

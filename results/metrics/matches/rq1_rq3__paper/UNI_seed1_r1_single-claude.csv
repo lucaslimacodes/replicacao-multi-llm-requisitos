@@ -1,0 +1,7 @@
+gt,req,sim_avg,sim_bert,sim_roberta,sim_openai
+the system shall not allow stays longer than 7 nights.,shall enforce a maximum stay duration of seven nights per accommodation booking.,0.8196091390526866,0.8283710874162087,0.8979295773551297,0.7325267523867215
+students shall provide their institutional email address during registration.,shall require users to be legitimate university students with valid institutional email addresses.,0.8531462989626063,0.8505641097731792,0.9744377891405304,0.7344369979741091
+the system shall verify the provided email via the corresponding university.,shall verify student status through integration with university email systems.,0.8416457926467856,0.8069080674803427,0.9104818412321213,0.8075474692278928
+students shall be able to filter the search by city and lodging period.,shall enable students to list and search for accommodations in different university cities using a points-based system.,0.8080267558233433,0.8619080848697332,0.9015266766699087,0.6606455059303877
+students shall be able to reject a booking for their own room.,shall allow students to book accommodations using their points and process transactions with a service fee deducted from the points.,0.802802849344581,0.8811479345928436,0.9709549557981008,0.5563056576427986
+students shall be able to leave reviews of rooms.,shall enable students to leave reviews and feedback on their accommodation experiences and on other students.,0.8816240642123968,0.8473115186146398,0.9843165978290055,0.8132440761935454

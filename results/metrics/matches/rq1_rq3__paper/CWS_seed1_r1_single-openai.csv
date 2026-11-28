@@ -1,0 +1,8 @@
+gt,req,sim_avg,sim_bert,sim_roberta,sim_openai
+the system must allow actors to organize their voice clips into a portfolio.,the system shall enable audio recording and portfolio management for students and professors.,0.8081142985411436,0.8374664303564887,0.9311345374362536,0.6557419278306886
+the system must allow web feeds to be turned on or off on a per-page basis.,the system shall provide notifications and web feeds to users through external notification systems.,0.8230655738908172,0.9131638870848408,0.9977347873962299,0.558298047191381
+the system must provide a wiki where actors can collaboratively create networks of documents.,the system shall support collaborative tools such as wikis and blogs for students and professors.,0.8370801404300505,0.8919846479752432,0.9731363023644919,0.6461194709504166
+the system must provide a blog engine.,the system shall depend on third-party components for web feeds and social tools.,0.801949453576722,0.9414158983708578,0.9387283063202484,0.5257041560390597
+"the system should be available 24 hours a day, 7 days a week.",the system shall maintain system availability during peak usage periods.,0.8566057459490791,0.9353055838248736,0.9799499292509288,0.6545617247714349
+the system should support at least 1000 concurrent users.,the system shall support scalability of audio storage and management for growing user bases.,0.8204642419717407,0.9374671913493151,0.9825344203179561,0.5413911142479509
+the system must be maintainable without substantial modification.,the system shall not replace existing courseware features.,0.8191646417452564,0.9337368978502254,0.9933266691221845,0.5304303582633596

@@ -1,0 +1,74 @@
+The system shall automatically identify orders containing perishable products and classify them as priority.
+The system shall compute and suggest routes that reduce transport time for priority orders.
+The system shall provide the shipment’s real-time location to the customer.
+The system shall generate reports confirming whether delivery occurred within the estimated shelf-life window.
+The system shall automatically apply the contractually defined additional fee for priority orders.
+The system shall provide 24/7 access to images captured by vehicle cameras via web/app.
+The system shall record the entire trip and retain footage for at least 30 days.
+The system shall allow live or recorded footage to be shared with authorized customers.
+Cameras shall be installed on every vehicle in the fleet.
+The system shall record the total time spent on each trip and the responsible driver.
+The system shall compare actual trip time with the previously calculated expectation.
+The system shall generate reports that rank drivers by efficiency.
+"The system shall display available runs with details (distance, deadline, price)."
+The driver shall be able to select runs within limits established by the company.
+Runs not chosen up to three days before departure shall be automatically reassigned.
+The system shall digitally record run exchanges between drivers upon mutual acceptance.
+The system shall calculate and display driver compensation considering distance and priority.
+The system shall classify high-value orders as “Critical Cargo.”
+The system shall update the vehicle’s position every 30 seconds for critical cargo.
+The system shall trigger an immediate alert in case of unauthorized box/trailer opening.
+The driver shall only be allowed to start the trip after biometric authentication in the app.
+Delivery shall be confirmed only after validation via QR code plus a code sent to the customer.
+The driver shall have a panic/alert button in the app to notify the control center in emergencies.
+The system shall apply differentiated pricing for critical cargo.
+The system shall automatically record each truck’s mileage and usage time via GPS integration.
+The system shall send automatic alerts to the manager and driver when a service is approaching.
+The system shall allow registration of authorized repair shops for scheduling maintenance.
+The system shall allow maintenance to be scheduled directly through the platform.
+The system shall generate reports comparing preventive versus corrective maintenance costs.
+The system shall maintain a maintenance history associated with each vehicle.
+The system shall display the truck’s current location and estimated time of arrival to the customer.
+The customer shall receive automatic notifications via SMS or app in case of delay.
+The estimated time shall be recalculated based on traffic and alternate routes.
+The system shall allow the customer to rate the delivery after receipt.
+The customer shall have access to the delivery history in the portal/app.
+"The driver shall be able to register incidents in the app (e.g., unscheduled stop, attempted theft)."
+"Box/trailer sensors, route deviation, or panic button activation shall automatically create incident records."
+The system shall generate reports with risk-area maps.
+The system shall suggest safer alternative routes based on recorded incidents.
+The monitoring center shall receive immediate alerts for incidents.
+"The driver shall register fuel fill-ups in the app, including photo of the receipt and odometer reading."
+The system shall cross-check fuel data with the route’s estimated consumption.
+"The system shall display fuel cost per kilometer, per driver, and per vehicle."
+The system shall generate monthly efficiency comparisons.
+"The system shall integrate with corporate fuel cards, importing data automatically."
+The system shall generate a loading list prioritizing deadlines and cargo type.
+Drivers shall receive a notice when the truck is ready for loading.
+The system shall use weighing sensors to prevent overloading.
+The system shall display an up-to-date loading order dashboard.
+The system shall generate reports on average warehouse waiting time.
+"The app shall display real-time notifications about weather, accidents, and road blockages."
+The system shall suggest alternative routes in case of blockages.
+The driver shall be able to submit manual alerts in the app.
+The system shall maintain an alert history for later analysis.
+"The dashboard shall show the status of each delivery (on time, delayed, at risk)."
+The system shall update data via the trucks’ GPS.
+Delayed deliveries shall be highlighted.
+"The manager shall be able to apply filters (driver, route, region, cargo type)."
+The system shall allow weekly or monthly export of punctuality metrics.
+Sensors in the trailer/box shall record temperature in real time.
+The system shall send an automatic temperature report to the customer at the end of the trip.
+The customer shall be notified if temperature goes out of the ideal range.
+The customer shall be able to track temperature via the portal/app.
+The system shall store temperature history for at least six months.
+The driver shall start and end driving shifts through the app.
+The system shall alert when the limit of consecutive driving hours is near.
+The system shall automatically store breaks together with the trip history.
+The driver shall be able to export weekly or monthly reports in PDF.
+Driving-time records shall be automatically shared with the contracting company.
+The system shall automatically import NF-e (electronic invoices) issued by the carrier.
+"The system shall validate tax ID (CNPJ), quantities, amounts, and invoice dates."
+The system shall generate an alert in case of data discrepancies.
+Electronic invoices shall be posted automatically into the inventory system without manual typing.
+The system shall keep a history of electronic invoices linked to each delivery.

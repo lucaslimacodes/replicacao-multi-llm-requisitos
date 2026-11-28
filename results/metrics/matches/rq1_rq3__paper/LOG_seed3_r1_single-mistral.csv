@@ -1,0 +1,3 @@
+gt,req,sim_avg,sim_bert,sim_roberta,sim_openai
+the system shall provide the shipment’s real-time location to the customer.,shall the system provide real-time visibility into cargo status to reduce losses and theft for all actors?,0.812264711008042,0.8474053898332772,0.9803072986221107,0.6090814445687383
+the system shall maintain a maintenance history associated with each vehicle.,shall the system not handle direct vehicle maintenance management?,0.8412333078981118,0.8629958377948945,0.9806771607483262,0.6800269251511145

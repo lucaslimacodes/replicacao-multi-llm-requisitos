@@ -1,0 +1,51 @@
+{
+  "experiment": "rq1_rq3",
+  "dataset": "CWS",
+  "seed": 1,
+  "n_gt": 20,
+  "nrounds": 1,
+  "improve": true,
+  "slots": {
+    "claude": {
+      "model": "phi4-mini",
+      "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753"
+    },
+    "google": {
+      "model": "gemma3:4b",
+      "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7"
+    },
+    "llama": {
+      "model": "llama3.1:8b",
+      "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e"
+    },
+    "mistral": {
+      "model": "mistral:7b",
+      "digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf"
+    },
+    "openai": {
+      "model": "qwen3:8b",
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41"
+    }
+  },
+  "unify_slot": "openai",
+  "improve_slot": "openai",
+  "params": {
+    "generate": {
+      "temperature": 0.1,
+      "num_predict": 6144
+    },
+    "unify": {
+      "temperature": 0.1,
+      "num_predict": 12288
+    },
+    "improve": {
+      "temperature": 0.3,
+      "num_predict": 12288
+    },
+    "max_ctx": 32768
+  },
+  "seconds": 710.2,
+  "finished_at": "2026-11-07T21:05:16",
+  "host": "lucas-desktop",
+  "python": "3.12.3"
+}

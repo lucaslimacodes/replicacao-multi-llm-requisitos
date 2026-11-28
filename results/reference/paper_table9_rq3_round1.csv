@@ -1,0 +1,11 @@
+dataset,config,covered,precision,recall,f1
+CWS,multi,10,0.18,0.50,0.26
+CWS,improved,18,0.12,0.90,0.21
+HOM,multi,26,0.18,0.62,0.28
+HOM,improved,17,0.11,0.40,0.18
+LIS,multi,14,0.17,0.42,0.24
+LIS,improved,14,0.13,0.42,0.20
+LOG,multi,51,0.34,0.69,0.46
+LOG,improved,46,0.29,0.62,0.39
+UNI,multi,25,0.33,0.76,0.46
+UNI,improved,23,0.30,0.70,0.42

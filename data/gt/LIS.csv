@@ -1,0 +1,33 @@
+The system shall display the hyperlinks and descriptions for the user to perform the desired functions as specified in the related UIS.
+The User shall be able to view the hyperlinks and descriptions listed.
+The User shall be able to choose a function by clicking the hyperlink.
+The system shall display the desired operational page for the user after clicking the hyperlink.
+A user with admin privileges shall be able to Add/Create a new user and associate the user with specified role(s) in the system.
+The system shall display an error message if the new user is found in the [system name] system.
+The system shall display an error message if the new user is not active in the Active Directory.
+The system shall display the xxx tab as the default tab.
+The user shall be able to create/add a new user manually or from a template.
+The user record shall inherit all specified role(s) settings in the template when the user record is created from the user template.
+The user shall be able to add additional roles manually while creating/adding a new user from a user template.
+The system shall save the user info to the database with specified roles associated with divisions for the newly created/added user.
+The system shall perform a search on the [system name] user display name and user name columns in the user tables to find the user and verify the user’s existence.
+The system shall perform a search in the Active Directory to verify the status of the user—Active/Inactive within the company—when the user attempts to create/add a new user in the [system name] system.
+The system shall generate a standard confirmation message after saving data and warning/caution messages after the cancel or close button is clicked.
+"The user must have the flexibility to click any tab to commence the adding process, although the xxx Tab shall display as the default tab."
+All required fields as specified in the UIS must be marked with a red asterisk alerting the user to fill the required fields in.
+The user shall be able to save data after creating/adding a new user or cancel data to abort the process.
+The system shall clear up data if the user chooses to click the Cancel button in the midst of creating/adding a new user.
+The system shall direct the user to the xxx Page if the user chooses to click the close button without entering any data.
+"The user must associate at least one role, division, designator code, and lab location at the time of creating/adding a new user."
+The user must fill in the required fields—User Name and Display Name—in the User Information section at the time of creating/adding a new user.
+The system shall generate a standard error/warning message after the user attempts to save data without associating one of each of the following criteria—xxx—and/or without filling in the required fields in the User Information section.
+The system shall provide the capability to open a pop-up window displaying information about the specific page along with links to supporting help topics upon selecting each Help link.
+The system shall display “[system name] Overview” page located under the Getting Started section of Help as default help topic page that will load upon selecting Help hypertext link.
+The system must allow users to easily navigate through each of the help topics by selecting a corresponding hypertext link provided in the left frame of the pop-up Help window.
+"The system shall display the [company name] logo in the top, right side of the screen on each of the help pages."
+The system must exhibit each of the help pages using the same color scheme and background as specified.
+The system shall provide searching ability to the users to quickly find specific topic material through the online help tool.
+The system shall provide an index to the users for a more in-depth search of topic contents through the online help tool.
+The system shall provide a Glossary for industry-related terms associated with [company name] and the [system name] system to the users through the online help tool.
+The system shall retain existing HIPAA compliance capabilities.
+The system shall follow HIPAA compliance capabilities in new functionality introduced to the system.

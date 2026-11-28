@@ -1,0 +1,70 @@
+The system operates as an independent home automation platform centered around a central gateway device that connects to a home's broadband Internet and communicates wirelessly with various environmental controllers, sensors, and appliances. It enables remote monitoring and control of home systems through a web server interface accessible from web-ready computers, cell phones, or PDAs. The system integrates with a home's existing infrastructure to manage climate, security, and appliance states.
+
+The system provides capabilities for environmental control including temperature and humidity regulation, comprehensive home security management with contact sensors and alarms, and appliance management for lighting and small appliances. It supports planning and scheduling of home parameters and generates historical reports on system operation and events. Users can monitor real-time conditions and override automated settings as needed.
+
+The system is designed for homeowners or residents who possess basic technical literacy to operate web and mobile interfaces. Users are expected to understand fundamental concepts of home climate control, security systems, and appliance management. The interface accommodates users accessing the system remotely for monitoring and control tasks without requiring advanced programming skills.
+
+The software operates in a residential environment, interfacing with a central home server and gateway device connected to a broadband Internet network. It communicates wirelessly with distributed sensors and controllers throughout the home. The system is accessible through standard web browsers on computers and mobile devices, requiring no specific proprietary platforms or unusual network configurations.
+
+The system must adhere to American Society of Heating, Refrigerating and Air-Conditioning Engineers standards for environmental control systems. It must maintain compatibility with centralized HVAC systems using various energy sources including gas, oil, electricity, and solar. The implementation requires wireless communication protocols for device connectivity and web standards for remote access interfaces.
+
+The system assumes the presence of reliable broadband Internet connectivity and continuous electrical power in the home environment. It depends on proper installation and functioning of wireless communication infrastructure between the gateway and peripheral devices. The system requires compatible HVAC systems and assumes standard residential electrical systems for appliance management functionality.
+
+```json
+{
+  "Goals": [
+    "Enable remote monitoring and control of home environmental systems",
+    "Provide automated scheduling and planning of home parameters",
+    "Deliver historical reporting on home system operations and events",
+    "Maintain compatibility with standard residential infrastructure"
+  ],
+  "Actors": [
+    "Homeowner",
+    "Resident",
+    "System Administrator"
+  ],
+  "Capabilities": [
+    "Environmental control including temperature and humidity regulation",
+    "Home security management with sensors and alarms",
+    "Appliance and lighting management",
+    "Planning and scheduling of home parameters",
+    "Historical reporting on system operation"
+  ],
+  "KeyIntegrations": [
+    "HVAC systems",
+    "Wireless sensor networks",
+    "Web and mobile interfaces",
+    "Home electrical systems"
+  ],
+  "Constraints": [
+    "Must adhere to ASHRAE standards",
+    "Must support multiple HVAC energy sources",
+    "Must use wireless communication protocols",
+    "Must follow web accessibility standards"
+  ],
+  "Assumptions": [
+    "Reliable broadband Internet connectivity available",
+    "Continuous electrical power maintained",
+    "Proper wireless infrastructure installed",
+    "Compatible residential systems present"
+  ],
+  "NonGoals": [
+    "Provide video surveillance capabilities",
+    "Manage non-residential building systems",
+    "Replace professional security monitoring services",
+    "Control non-electrical home systems"
+  ],
+  "SuccessMetrics": [
+    "Successful remote access and control operations",
+    "Accurate environmental parameter maintenance",
+    "Reliable security breach detection and response",
+    "Correct historical reporting generation"
+  ],
+  "OpenQuestions": [
+    "Specific wireless communication protocols to be implemented",
+    "Data retention policies for historical reports",
+    "Backup power requirements for system continuity",
+    "Integration methods with legacy home systems"
+  ]
+}
+```

@@ -1,0 +1,5 @@
+gt,req,sim_avg,sim_bert,sim_roberta,sim_openai
+the system must store audio clips in a format conducive to speech.,the system shall be scalable to accommodate growing user bases and audio storage needs.,0.8027503145465412,0.9168323050932786,0.9060653364569259,0.585353302089419
+"the system should be available 24 hours a day, 7 days a week.",the system shall aim for high system availability during peak usage.,0.8564269226210625,0.9472555016387566,0.9842963762858082,0.6377288899386223
+the system should support at least 1000 concurrent users.,the system shall be designed for user satisfaction with enhanced features.,0.8115089549628136,0.9442658951025417,0.9908396968991672,0.4994212728867319
+the system must be maintainable without substantial modification.,the system shall run on common server platforms to facilitate deployment and maintenance.,0.8013229395266745,0.9224075431927045,0.9235818102187131,0.5579794651686061

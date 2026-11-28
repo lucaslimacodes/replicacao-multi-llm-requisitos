@@ -1,0 +1,2 @@
+gt,req,sim_avg,sim_bert,sim_roberta,sim_openai
+the system shall provide the shipment’s real-time location to the customer.,"shall the system provide real-time visibility into cargo status for all goods in transit, reducing losses and theft?",0.8017396324430871,0.8239698511854457,0.9470187783738454,0.63423026776997

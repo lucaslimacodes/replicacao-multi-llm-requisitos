@@ -1,0 +1,18 @@
+# Geração (Ollama via HTTP) e pipeline
+requests>=2.31
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+pyyaml>=6.0
+tiktoken>=0.7
+# Avaliação
+python-dotenv>=1.0
+openai>=1.40
+transformers>=4.44
+# torch: instale a versão CPU separadamente (ver README) para economizar disco
+matplotlib>=3.8
+
+# notebook de comparação (notebooks/)
+ipykernel
+nbconvert
+nbformat

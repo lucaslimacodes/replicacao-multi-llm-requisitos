@@ -1,0 +1,20 @@
+The system must allow for multiple file upload to be configured on a per-page basis.
+The system must allow actors to organize their voice clips into a portfolio.
+The system must allow actors to download their voice clips in a flexible format.
+The system must store audio clips in a format conducive to speech.
+The system must allow actors to delete recorded clips.
+The system must allow web feeds to be turned on or off on a per-page basis.
+An actor must be able to search through pages in a course.
+The system must display a search box on every page after an actor has logged in.
+A course administrator must be able to grade an assignment.
+The system should display grade information to the appropriate actor.
+The system should maintain a grade history.
+The system must provide a wiki where actors can collaboratively create networks of documents.
+The system must provide a blog engine.
+The system must provide both e-mail and SMS notifications for pages.
+The system must be backed up on a configurable schedule.
+"The system should be available 24 hours a day, 7 days a week."
+The system should support at least 1000 concurrent users.
+The system must be maintainable without substantial modification.
+Users must have easy access to help while interacting with the system.
+"System administrators must have access to comprehensive, searchable documentation."
