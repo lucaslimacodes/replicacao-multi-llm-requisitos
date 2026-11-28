@@ -113,4 +113,4 @@ Os prompts, as descrições dos sistemas e os gabaritos vêm do artefato do arti
 ([Zenodo, doi:10.5281/zenodo.17501425](https://doi.org/10.5281/zenodo.17501425)). Três dos conjuntos (CWS,
 HOM e LIS) vêm do dataset [PURE](https://doi.org/10.1109/RE.2017.29).
 
-Replicação feita por Lucas Lima (Centro de Informática, UFPE).
+Foram utilizadas LLMs para criação dos scripts e dos notebooks utilizados para interpretação dos dados obtidos no experimento
